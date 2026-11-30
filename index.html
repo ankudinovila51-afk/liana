@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Программист</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+
+        .contact-info span {
+            margin: 0 15px;
+            display: inline-block;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .section-title {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-content {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .skill-item {
+            background: #f8f9fa;
+            padding: 12px 18px;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+            font-weight: 500;
+        }
+
+        .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .experience-title {
+            font-weight: 600;
+            color: #333;
+            font-size: 1.1em;
+        }
+
+        .experience-company {
+            color: #667eea;
+            font-weight: 500;
+            margin: 5px 0;
+        }
+
+        .experience-date {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        .experience-description {
+            color: #555;
+            margin-top: 8px;
+        }
+
+        .education-item {
+            margin-bottom: 15px;
+        }
+
+        .education-degree {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .education-school {
+            color: #667eea;
+            margin: 5px 0;
+        }
+
+        .education-year {
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        ul li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Березюк Лиана Денисовна </h1>
+            <p>Full-Stack Разработчик</p>
+            <div class="contact-info">
+                <span>Email: liana@email.com</span>
+                <span>Телефон: +7 (999) 164-64-64</span>
+                <span>GitHub: github.com/alexivanov</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Профессиональный профиль</h2>
+                <div class="section-content">
+                    программист на этапе обучения
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Технические навыки</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">JavaScript/TypeScript</div>
+                    <div class="skill-item">React, Vue.js</div>
+                    <div class="skill-item">Node.js, Express</div>
+                    <div class="skill-item">Python, Django</div>
+                    <div class="skill-item">PostgreSQL, MongoDB</div>
+                    <div class="skill-item">Docker, Kubernetes</div>
+                    <div class="skill-item">AWS, GCP</div>
+                    <div class="skill-item">Git, CI/CD</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Опыт работы</h2>
+                <div class="experience-item">
+                    <div class="experience-title">Senior Full-Stack Developer</div>
+                    <div class="experience-company">Tech Solutions Inc.</div>
+                    <div class="experience-date">Январь 2022 - Настоящее время</div>
+                    <div class="experience-description">
+                        <ul>
+                            <li>Руководство командой из 5 разработчиков</li>
+                            <li>Разработка микросервисной архитектуры</li>
+                            <li>Оптимизация производительности системы на 40%</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-title">Middle Frontend Developer</div>
+                    <div class="experience-company">Digital Agency Pro</div>
+                    <div class="experience-date">Март 2020 - Декабрь 2021</div>
+                    <div class="experience-description">
+                        <ul>
+                            <li>Разработка SPA на React и Vue.js</li>
+                            <li>Интеграция с REST API и GraphQL</li>
+                            <li>Внедрение системы тестирования</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Образование</h2>
+                <div class="education-item">
+                    <div class="education-degree">Бакалавр информатики и вычислительной техники</div>
+                    <div class="education-school">Московский Государственный Технический Университет</div>
+                    <div class="education-year">2015 - 2019</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Ключевые проекты</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>E-commerce платформа с обработкой 10,000+ заказов в день</li>
+                        <li>Система аналитики в реальном времени для финтех-компании</li>
+                        <li>Мобильное приложение с 50,000+ активных пользователей</li>
+                        <li>Open-source библиотека компонентов (2,000+ stars на GitHub)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Сертификации и курсы</h2>
+                <div class="section-content">
+                    <ul>
+                        <li>AWS Certified Solutions Architect (2023)</li>
+                        <li>Google Cloud Professional Developer (2022)</li>
+                        <li>Advanced React Patterns (2021)</li>
+                        <li>System Design Interview Preparation (2020)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
